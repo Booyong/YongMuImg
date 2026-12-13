@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "revision": "images-20261213-2",
+  "check_interval_hours": 6,
+  "modules": {
+    "splash": {
+      "enabled": true,
+      "images": [
+        {
+          "id": "03bfbb35b41440308569",
+          "sha256": "03bfbb35b414403085696c0c43ad6eb75e452955a74981fecf18526f36389a47",
+          "size": 1139638,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/076ae7bb9a.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "8d41251ecf68b66327b0",
+          "sha256": "8d41251ecf68b66327b0c4968dc657062a2aee3e69492ac622afaa94accf2e48",
+          "size": 615328,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/28ff0260fa.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "72c0b13b124a0d51d0dd",
+          "sha256": "72c0b13b124a0d51d0dd9f6ad299dab7e9b73790983732d9f99b3da15d2c32d3",
+          "size": 1436569,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Apple.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "c0f4bfc29d48978482ab",
+          "sha256": "c0f4bfc29d48978482abca12f37f6877ada0fcf3d735a22180c9dfed61dae84d",
+          "size": 3309926,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/canvasguangy.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "0ba42fef81246280c62a",
+          "sha256": "0ba42fef81246280c62a1e8529e0f4ac795cc80d81ff2b31e685dea9e5294ad0",
+          "size": 4006744,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Chinese%20Ink%20-%20The%20Good%20Shepherd.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "594158b0addfc1bf0760",
+          "sha256": "594158b0addfc1bf076095ca0ae22437013ee6f444cf883fbb8eee00e9686845",
+          "size": 1630162,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Cross%20of%20Light%20and%20Shadow.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "6455c1da50a435f54192",
+          "sha256": "6455c1da50a435f54192e71cd769477ac8250668541f8a59eab4bf76398b49b5",
+          "size": 4833702,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Holy%20Spirit%20Dove%20of%20Light.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "d7f341c349fefc3347b5",
+          "sha256": "d7f341c349fefc3347b5e1282631cbe56568310ce7ef2a45087281d29c67d98e",
+          "size": 1765939,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Holy%20Spirit%20Dove.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "bcec8a00167ff5db96be",
+          "sha256": "bcec8a00167ff5db96beaf1361540c485786875360ad034c346639f17012afbc",
+          "size": 4468383,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/IMGshengling.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "c962f7a92caa9747481e",
+          "sha256": "c962f7a92caa9747481e4bdd93924b65cadbbd2788faad0022e7dca0d2ee131b",
+          "size": 4663982,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Oil%20Painting%20-%20Bible%20and%20Quiet%20Prayer.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "ffcb45f82d937e8d65c1",
+          "sha256": "ffcb45f82d937e8d65c1bb58b0d6957c83551582602796ffb2068c50830cc0ae",
+          "size": 4944186,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Open%20Bible%20Beneath%20the%20Cross.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "ba4a38d5ecc9fe65e834",
+          "sha256": "ba4a38d5ecc9fe65e8344cbe474648c5fa4a067b9206aa629d71fba5271c772b",
+          "size": 4623127,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Paper%20Cut%20-%20Resurrection%20Morning.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "0967344674c49e3e5bc7",
+          "sha256": "0967344674c49e3e5bc798576797e4399263039db925e38afdd2818acbe691d1",
+          "size": 3967731,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Qfuhuo28372.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "8cd1e6f2e40df0599b7b",
+          "sha256": "8cd1e6f2e40df0599b7b1227847a567e33e67c1c7b87f7f8607a612faa64d02f",
+          "size": 4289154,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Radiant%20Cross%20Above%20Clouds.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "11b2a4733a958533c345",
+          "sha256": "11b2a4733a958533c345acbbf91b5bcfce7f76b261e92e70bf8011e7be64a2aa",
+          "size": 2288748,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Road%20of%20Hope.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "82e2378ab42f844f4378",
+          "sha256": "82e2378ab42f844f4378e63b5c7496f2c43c1b6870f599e4792a8fdaf621e396",
+          "size": 2001226,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/SOM.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "0a94f758f01fb383b573",
+          "sha256": "0a94f758f01fb383b5730845438c37b077356102d55b4397b7e0d6c7024c5d66",
+          "size": 5091960,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Stained%20Glass%20-%20Dove%20and%20Cross.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "c62e1ef90dab8c289a7d",
+          "sha256": "c62e1ef90dab8c289a7d5d6d7720a01fc424e4e4ca8df3885b52c8da2446345f",
+          "size": 2191128,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/Valley%20Dawn.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        },
+        {
+          "id": "deb7758bbd8682697956",
+          "sha256": "deb7758bbd868269795682061bd9ee4ca4cc622ec088717e13135009e191a9ae",
+          "size": 2649039,
+          "extension": ".png",
+          "urls": [
+            "https://github.com/Booyong/YongMuImg/releases/download/images-20261213-1/watercolor%20style.png"
+          ],
+          "start_at": null,
+          "end_at": null
+        }
+      ]
+    }
+  }
+}
